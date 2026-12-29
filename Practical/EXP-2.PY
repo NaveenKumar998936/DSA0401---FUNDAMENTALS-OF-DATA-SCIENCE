@@ -1,4 +1,4 @@
-import numpy as np=
+import numpy as np
 sales = np.array([
     [100, 200, 300],
     [150, 250, 350],
